@@ -1,0 +1,91 @@
+{
+  "version": "0.1.1",
+  "projects": [
+    {
+      "name": "Quadruped Web Demo",
+      "id": null,
+      "scenes": [
+        {
+          "name": "Go2 Flat Terrain",
+          "path": "go2_flat_terrain/scene.mjz",
+          "policies": [
+            {
+              "name": "Robust",
+              "config": "go2_flat_terrain/robust.json",
+              "source": "/home/umar/ws/agent_ws/ws_mjswan/quadruped_webdemo/src/quadruped_webdemo/assets/policy/unitree_go2/robust.onnx"
+            },
+            {
+              "name": "Vanilla",
+              "config": "go2_flat_terrain/vanilla.json",
+              "source": "/home/umar/ws/agent_ws/ws_mjswan/quadruped_webdemo/src/quadruped_webdemo/assets/policy/unitree_go2/vanilla.onnx"
+            }
+          ]
+        },
+        {
+          "name": "Go2 Ramp",
+          "path": "go2_ramp/scene.mjz",
+          "policies": [
+            {
+              "name": "Robust",
+              "config": "go2_ramp/robust.json",
+              "source": "/home/umar/ws/agent_ws/ws_mjswan/quadruped_webdemo/src/quadruped_webdemo/assets/policy/unitree_go2/robust.onnx"
+            },
+            {
+              "name": "Vanilla",
+              "config": "go2_ramp/vanilla.json",
+              "source": "/home/umar/ws/agent_ws/ws_mjswan/quadruped_webdemo/src/quadruped_webdemo/assets/policy/unitree_go2/vanilla.onnx"
+            }
+          ]
+        },
+        {
+          "name": "Go2 Stairs",
+          "path": "go2_stairs/scene.mjz",
+          "policies": [
+            {
+              "name": "Robust",
+              "config": "go2_stairs/robust.json",
+              "source": "/home/umar/ws/agent_ws/ws_mjswan/quadruped_webdemo/src/quadruped_webdemo/assets/policy/unitree_go2/robust.onnx"
+            },
+            {
+              "name": "Vanilla",
+              "config": "go2_stairs/vanilla.json",
+              "source": "/home/umar/ws/agent_ws/ws_mjswan/quadruped_webdemo/src/quadruped_webdemo/assets/policy/unitree_go2/vanilla.onnx"
+            }
+          ]
+        },
+        {
+          "name": "Go2 Rough Field",
+          "path": "go2_rough_field/scene.mjz",
+          "policies": [
+            {
+              "name": "Robust",
+              "config": "go2_rough_field/robust.json",
+              "source": "/home/umar/ws/agent_ws/ws_mjswan/quadruped_webdemo/src/quadruped_webdemo/assets/policy/unitree_go2/robust.onnx"
+            },
+            {
+              "name": "Vanilla",
+              "config": "go2_rough_field/vanilla.json",
+              "source": "/home/umar/ws/agent_ws/ws_mjswan/quadruped_webdemo/src/quadruped_webdemo/assets/policy/unitree_go2/vanilla.onnx"
+            }
+          ]
+        },
+        {
+          "name": "Unitree Go1",
+          "path": "unitree_go1/scene.mjz",
+          "policies": [
+            {
+              "name": "HiMLoco",
+              "config": "unitree_go1/himloco.json",
+              "source": "/home/umar/ws/agent_ws/ws_mjswan/quadruped_webdemo/src/quadruped_webdemo/assets/policy/unitree_go1/himloco.onnx"
+            },
+            {
+              "name": "Decap",
+              "config": "unitree_go1/decap.json",
+              "source": "/home/umar/ws/agent_ws/ws_mjswan/quadruped_webdemo/src/quadruped_webdemo/assets/policy/unitree_go1/decap.onnx"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
