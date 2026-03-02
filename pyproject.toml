@@ -1,0 +1,40 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build]
+exclude = ["**/__pycache__/**"]
+
+[tool.hatch.build.targets.sdist]
+only-include = ["src/quadruped_webdemo", "tools", "tests", "docs", "README.md", "pyproject.toml"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/quadruped_webdemo"]
+
+[project]
+name = "quadruped-webdemo"
+version = "0.1.0"
+description = "Self-contained quadruped browser demo built on top of mjswan."
+readme = "README.md"
+requires-python = ">=3.10, <3.13"
+license = { text = "Apache-2.0" }
+authors = [{ name = "OpenAI Codex" }]
+dependencies = [
+  "mujoco==3.5.0",
+  "onnx>=1.20.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0",
+]
+validation = [
+  "pillow>=10.0.0",
+  "playwright>=1.40.0",
+]
+
+[project.scripts]
+quadruped-webdemo = "quadruped_webdemo.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

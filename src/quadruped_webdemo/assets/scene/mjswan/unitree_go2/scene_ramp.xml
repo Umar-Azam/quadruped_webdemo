@@ -1,0 +1,28 @@
+<mujoco model="go2 ramp scene">
+  <include file="go2.xml"/>
+
+  <statistic center="0.7 0 0.12" extent="1.2"/>
+
+  <visual>
+    <map force="0.1" zfar="30"/>
+    <headlight diffuse="0.6 0.6 0.6" ambient="0.3 0.3 0.3" specular="0 0 0"/>
+    <rgba haze="0.15 0.25 0.35 1"/>
+    <global azimuth="-130" elevation="-20"/>
+  </visual>
+
+  <asset>
+    <texture type="skybox" builtin="gradient" rgb1="0.3 0.5 0.7" rgb2="0 0 0" width="512" height="3072"/>
+    <texture name="grid" type="2d" builtin="checker" width="512" height="512" rgb1=".12 .18 .26" rgb2=".22 .28 .36"/>
+    <material name="groundplane" texture="grid" texuniform="true" texrepeat="24 24" reflectance="0.2"/>
+    <material name="terrain" rgba="0.66 0.59 0.42 1"/>
+  </asset>
+
+  <worldbody>
+    <light pos="0 0 1.5" dir="0 0 -1" directional="true"/>
+    <geom name="floor" size="0 0 0.05" type="plane" material="groundplane" friction="2.0 0.005 0.0001"/>
+    <geom name="ramp" type="box" material="terrain" size="0.7 0.7 0.04" pos="1.0 0 0.04"
+      quat="0.99756 0 0.06976 0" friction="2.0 0.005 0.0001"/>
+    <geom name="landing" type="box" material="terrain" size="0.35 0.7 0.12" pos="1.95 0 0.12"
+      friction="2.0 0.005 0.0001"/>
+  </worldbody>
+</mujoco>
