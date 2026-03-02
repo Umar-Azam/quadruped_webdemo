@@ -11,6 +11,8 @@ directories, and environment names:
 - local serve, static build, and GitHub Pages export are exposed through a
   single CLI
 
+# [https://umar-azam.github.io/quadruped_webdemo/](Live Demo)
+
 ## Gallery
 
 | Static image | Video | Animated preview |
