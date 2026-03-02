@@ -1,0 +1,25 @@
+{
+  "capture_source": "browser-validation-page",
+  "validation_dir": "validation_keyboard",
+  "static_image": "go2_flat_terrain_simulation.png",
+  "gif": "go2_live_demo.gif",
+  "mp4": "go2_live_demo.mp4",
+  "fps": 2,
+  "frame_sources": [
+    "go2_flat_terrain/idle.png",
+    "go2_flat_terrain/driven.png",
+    "go2_ramp/driven.png",
+    "go2_stairs/driven.png",
+    "go2_rough_field/driven.png",
+    "go2_flat_terrain/released.png"
+  ],
+  "static_source": "go2_flat_terrain/driven.png",
+  "image_size": {
+    "width": 1600,
+    "height": 960
+  },
+  "notes": [
+    "These assets are built from browser-native validation screenshots.",
+    "GUI desktop captures are intentionally excluded from the README gallery."
+  ]
+}

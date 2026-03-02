@@ -15,14 +15,17 @@ directories, and environment names:
 
 | Static image | Video | Animated preview |
 | --- | --- | --- |
-| ![Go2 GUI capture](docs/gallery/go2_flat_terrain_gui.png) | [Go2 live demo video](docs/gallery/go2_live_demo.mp4) | ![Go2 animated gallery preview](docs/gallery/go2_live_demo.gif) |
+| ![Go2 simulation capture](docs/gallery/go2_flat_terrain_simulation.png) | [Go2 live demo video](docs/gallery/go2_live_demo.mp4) | ![Go2 animated gallery preview](docs/gallery/go2_live_demo.gif) |
 
 Additional gallery assets:
 
-- `docs/gallery/selkies_connected.png`
-- `docs/gallery/go2_flat_terrain_gui.png`
+- `docs/gallery/go2_flat_terrain_simulation.png`
 - `docs/gallery/go2_live_demo.gif`
 - `docs/gallery/go2_live_demo.mp4`
+- `docs/gallery/gallery_capture_metadata.json`
+
+The gallery media is generated from browser-native validation screenshots rather
+than from the GUI desktop stream.
 
 ## What this repo contains
 
@@ -158,6 +161,24 @@ python tools/validate_quadruped_gui_keyboard.py \
   --selkies-url http://localhost:8080 \
   --output-dir ./artifacts/validation_gui_keyboard
 ```
+
+### README gallery capture
+
+To regenerate the README gallery from browser-native app screenshots:
+
+```bash
+python tools/validate_quadruped_keyboard.py \
+  --url http://127.0.0.1:8877 \
+  --browser firefox \
+  --output-dir ./artifacts/validation_keyboard
+
+python tools/build_readme_gallery.py \
+  --validation-dir ./artifacts/validation_keyboard \
+  --output-dir ./docs/gallery
+```
+
+If headless Chromium is unstable on your machine, prefer `--browser firefox`
+for the validation step.
 
 ## GitHub Pages
 

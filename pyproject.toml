@@ -29,6 +29,8 @@ dev = [
   "pytest>=8.0.0",
 ]
 validation = [
+  "imageio>=2.37.0",
+  "imageio-ffmpeg>=0.6.0",
   "pillow>=10.0.0",
   "playwright>=1.40.0",
 ]
