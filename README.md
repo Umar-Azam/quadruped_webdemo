@@ -13,15 +13,16 @@ directories, and environment names:
 
 ## Gallery
 
-| Static image | Animated demo |
-| --- | --- |
-| ![Go2 GUI capture](docs/gallery/go2_flat_terrain_gui.png) | ![Go2 animated gallery preview](docs/gallery/go2_live_demo.gif) |
+| Static image | Video | Animated preview |
+| --- | --- | --- |
+| ![Go2 GUI capture](docs/gallery/go2_flat_terrain_gui.png) | [Go2 live demo video](docs/gallery/go2_live_demo.mp4) | ![Go2 animated gallery preview](docs/gallery/go2_live_demo.gif) |
 
 Additional gallery assets:
 
 - `docs/gallery/selkies_connected.png`
 - `docs/gallery/go2_flat_terrain_gui.png`
 - `docs/gallery/go2_live_demo.gif`
+- `docs/gallery/go2_live_demo.mp4`
 
 ## What this repo contains
 
